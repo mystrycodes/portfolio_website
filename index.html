@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afraz Hussain Syed | Software Engineer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Overlay UI -->
+    <div id="app">
+        
+        <!-- Navigation / Header -->
+        <nav class="hud-nav">
+            <div class="logo">AHS<span class="blink">_</span>SYSTEM</div>
+            <ul class="nav-links">
+                <li><a href="#about" data-text="ABOUT">ABOUT</a></li>
+                <li><a href="#experience" data-text="EXP">EXP</a></li>
+                <li><a href="#projects" data-text="PROJECTS">PROJECTS</a></li>
+                <li><a href="#skills" data-text="SKILLS">SKILLS</a></li>
+                <li><a href="#contact" data-text="CONTACT">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <header id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="AFRAZ HUSSAIN SYED">AFRAZ HUSSAIN SYED</h1>
+                </div>
+                <h2 class="subtitle">SOFTWARE ENGINEER <span class="accent">||</span> DATA ENGINEER</h2>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> DALLAS, TX</p>
+                <div class="cta-group">
+                    <a href="#contact" class="cyber-btn">INITIALIZE CONTACT</a>
+                    <a href="#experience" class="cyber-btn secondary">VIEW LOGS</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- 3D Model or Avatar Placeholder could go here -->
+                <div class="cyber-circle"></div>
+            </div>
+        </header>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <h2 class="section-title">SYSTEM LOGS <span class="small">// EXPERIENCE</span></h2>
+            <div class="timeline-container">
+                
+                <!-- CentrAI -->
+                <div class="timeline-item" data-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content card">
+                        <div class="card-header">
+                            <h3>CentrAI</h3>
+                            <span class="role">Software Engineer</span>
+                            <span class="date">Aug 2025 – Present</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Engineered RAG systems for legal teams (LangChain, LlamaIndex, FAISS, Transformer embeddings), improving Recall@5 from 65% to 82%.</li>
+                            <li>Implemented deterministic RAG evaluation pipelines (RAGAS, TruLens), maintaining 90% validated answer accuracy.</li>
+                            <li>Delivered AI-powered learning assistant supporting 100+ students, reducing manual support workload by 40%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Paycom -->
+                <div class="timeline-item" data-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content card">
+                        <div class="card-header">
+                            <h3>Paycom Payroll LLC</h3>
+                            <span class="role">Software Development Engineer Intern</span>
+                            <span class="date">May 2025 – Aug 2025</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Built backend microservices for recommendation systems (Python, FastAPI, FAISS, MySQL), processing 5M+ interactions.</li>
+                            <li>Achieved 89% Recall@10 and 91% NDCG@10 via offline model evaluation.</li>
+                            <li>Optimized internal APIs to maintain <200ms latency under concurrent production workloads.</li>
+                            <li>Automated model retraining/deployment with Docker & CI/CD, reducing manual effort by 60%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- UNT -->
+                <div class="timeline-item" data-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content card">
+                        <div class="card-header">
+                            <h3>University of North Texas</h3>
+                            <span class="role">Software Engineer Student Assistant</span>
+                            <span class="date">Jan 2024 – Dec 2025</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Built Python-based internal web tools/automation pipelines, reducing manual grading overhead by 40%.</li>
+                            <li>Led backend labs/code reviews for 400+ students.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                 <!-- FewCuts -->
+                 <div class="timeline-item" data-tilt>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content card">
+                        <div class="card-header">
+                            <h3>FewCuts Inc</h3>
+                            <span class="role">Research & Software Engineer Intern</span>
+                            <span class="date">Jun 2022 – Nov 2022</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Engineered media processing pipelines (Python, MongoDB GridFS), reducing retrieval latency by 30%.</li>
+                            <li>Scaled Flask-based backend services supporting 100+ daily file ingestions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">MODULES <span class="small">// PROJECTS</span></h2>
+            <div class="grid-container">
+                
+                <div class="project-card card" data-tilt>
+                    <div class="card-glow"></div>
+                    <h3>Fault-Tolerant ML Inference Service</h3>
+                    <p class="tech-stack">Python, FastAPI, PyTorch, Redis, Docker, Prometheus, Next.js</p>
+                    <p>Production-grade ML inference service sustaining 300+ RPS with <200ms P95 latency. Implemented circuit breakers, retries, and canary rollouts.</p>
+                </div>
+
+                <div class="project-card card" data-tilt>
+                    <div class="card-glow"></div>
+                    <h3>EDZone</h3>
+                    <p class="tech-stack">Node.js, MongoDB, React, Generative AI</p>
+                    <p>Full-stack LMS supporting 500+ learners. Integrated GenAI assessment workflows, increasing engagement by 25%.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">CAPABILITIES <span class="small">// SKILLS</span></h2>
+            
+            <div class="skill-category">
+                <h3>LANGUAGES</h3>
+                <div class="skill-chips">
+                    <span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Java</span><span>C++</span><span>SQL</span><span>PHP</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>BACKEND & APIs</h3>
+                <div class="skill-chips">
+                    <span>FastAPI</span><span>.NET Core</span><span>Microservices</span><span>Flask</span><span>Express.js</span><span>Kafka</span><span>gRPC</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>FRONTEND</h3>
+                <div class="skill-chips">
+                    <span>React</span><span>Next.js</span><span>Angular</span><span>Tailwind CSS</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>CLOUD & DEVOPS</h3>
+                <div class="skill-chips">
+                    <span>AWS</span><span>Docker</span><span>CI/CD</span><span>Kubernetes</span><span>Prometheus</span><span>Grafana</span>
+                </div>
+            </div>
+        </section>
+
+         <!-- Education Section -->
+         <section id="education" class="section">
+            <h2 class="section-title">DATA BANKS <span class="small">// EDUCATION</span></h2>
+            <div class="grid-container">
+                <div class="edu-card card">
+                    <h3>University of North Texas</h3>
+                    <p>Master of Science in Data Engineering</p>
+                    <p class="gpa">GPA: 4.0</p>
+                </div>
+                <div class="edu-card card">
+                    <h3>Osmania University</h3>
+                    <p>Bachelor of Engineering in Computer Science</p>
+                    <p class="gpa">GPA: 3.8</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer / Contact -->
+        <footer id="contact" class="footer">
+            <div class="footer-content">
+                <h2>ESTABLISH CONNECTION</h2>
+                <div class="social-links">
+                    <a href="mailto:afrazhussain.syed@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com/in/afrazhussainsyed" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/mystrycodes" target="_blank" class="social-btn"><i class="fab fa-github"></i></a>
+                    <a href="tel:+19408436383" class="social-btn"><i class="fas fa-phone"></i></a>
+                </div>
+                <p class="copyright">SYSTEM DESIGN BY ANTIGRAVITY // © 2026</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Vanilla Tilt for 3D card effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    
+    <script src="background.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
